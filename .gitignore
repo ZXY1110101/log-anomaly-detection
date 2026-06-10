@@ -1,0 +1,41 @@
+# Competition datasets — never commit
+*.csv
+*.tsv
+data/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Jupyter artefacts
+.ipynb_checkpoints/
+
+# Submission files
+submission*.csv
+submission*.pkl
+*_preds.pkl
+interval_preds*.pkl
+submission_final*.pkl
+
+# Pretrained model caches / LoRA outputs
+lora-output/
+lora-saved*/
+qwen*/
+qwen-lora-output/
+unsloth_compiled_cache/
+
+# Misc local scratch
+*.pkl
+*.pickle
+*.html
+__pycache__/
+.env
+
+# Pre-cleanup backups (contain original unredacted notebooks)
+backup/
+
+# This cleanup script
+_cleanup.py
